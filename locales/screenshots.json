@@ -49,13 +49,33 @@
     "./screenshots_dev/dev_05/membres.png",
     "./screenshots_dev/dev_05/profil.png"
   ],
-  "dev_06": ["./screenshots_dev/dev_06/test.png"],
+  "dev_06": [
+    "./screenshots_dev/dev_06/test.png"
+  ],
   "dev_07": [
     "./screenshots_dev/dev_07/graph_01.png",
     "./screenshots_dev/dev_07/graph_02.png",
     "./screenshots_dev/dev_07/perso.png",
     "./screenshots_dev/dev_07/skills.png"
   ],
-  "dev_08": ["./screenshots_dev/dev_08/page.png"],
-  "dev_09": [""]
+  "dev_08": [
+    "./screenshots_dev/dev_08/page.png"
+  ],
+  "dev_10": [
+    "./screenshots_dev/dev_10/home_1.png",
+    "./screenshots_dev/dev_10/home_2.png",
+    "./screenshots_dev/dev_10/image_finder.png",
+    "./screenshots_dev/dev_10/maths.png",
+    "./screenshots_dev/dev_10/results.png"
+  ],
+  "dev_11": [
+    "./screenshots_dev/dev_11/connexion.png",
+    "./screenshots_dev/dev_11/home-shop.png",
+    "./screenshots_dev/dev_11/home.png",
+    "./screenshots_dev/dev_11/inscription.png",
+    "./screenshots_dev/dev_11/produit-liste.png",
+    "./screenshots_dev/dev_11/produit-page.png",
+    "./screenshots_dev/dev_11/produit-vide.png",
+    "./screenshots_dev/dev_11/profil.png"
+  ]
 }
